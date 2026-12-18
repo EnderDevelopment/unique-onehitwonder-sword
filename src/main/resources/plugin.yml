@@ -1,0 +1,9 @@
+name: UnselfishSword
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  unselfishsword:
+    description: Give an unselfish sword that one-hits players but breaks after one use.
+    usage: /unselfishsword [player]
+    permission: unselfishsword.give
